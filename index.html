@@ -1,197 +1,23 @@
 <!DOCTYPE html>
-
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Soudabeh Gharibi — psychotherapy, psychoanalysis and writing in Toronto." name="description"/>
-<title>Soudabeh Gharibi | Psychotherapy &amp; Psychoanalysis</title>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
-<style>
-:root{--cream:#faf8f2;--ink:#1d211f;--green:#456e63;--gold:#bc9877;--muted:#777b76}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}
-.site-header{border-bottom:1px solid #e9e6df;background:rgba(250,248,242,.96)}.header-inner{max-width:1400px;margin:auto;padding:20px 5.5%;display:flex;align-items:center;justify-content:space-between;gap:32px}.identity{display:flex;align-items:center;gap:18px}.leaf{width:39px;height:52px;color:var(--green);flex:none}.identity-name{font:400 clamp(24px,2.5vw,37px)/1.12 'Playfair Display',Georgia,serif;white-space:nowrap}.identity-sub{margin-top:9px;font-size:9px;letter-spacing:3px;color:#565f5b;white-space:nowrap}.nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:clamp(15px,2.2vw,35px)}.nav a{font-size:11px;letter-spacing:.6px;color:#4c6b64;padding:10px 0}.nav a:hover,.nav a:focus{border-bottom:1px solid var(--green)}
-.hero{position:relative;max-width:1400px;min-height:680px;margin:auto;padding:75px 6.5% 85px 15%;display:grid;grid-template-columns:1.2fr .9fr;gap:7%;align-items:center;overflow:hidden}.decor{position:absolute;left:-50px;top:80px;font:italic 510px/.9 'Playfair Display',serif;color:#e9e7df;opacity:.48;pointer-events:none;z-index:0}.hero-copy,.portrait-wrap{position:relative;z-index:1}.eyebrow{font-size:13px;letter-spacing:4px;color:var(--gold);margin-bottom:35px}.hero h1{font:400 clamp(43px,5.4vw,78px)/1.19 'Playfair Display',Georgia,serif;letter-spacing:-2px;margin:0 0 32px}.hero h1 em{font-weight:400;color:var(--green)}.description{font:italic clamp(19px,2vw,27px)/1.55 'Playfair Display',Georgia,serif;color:#4d5551;max-width:570px;margin:0 0 44px}.cta{display:inline-flex;align-items:center;gap:25px;padding:20px 32px;border-radius:40px;background:var(--green);color:#fff;letter-spacing:2px;font-size:12px;transition:background .2s}.cta:hover{background:#34584f}.cta span{font-size:22px;line-height:0}.consult{font:16px 'Playfair Display',serif;color:#91938e;margin:20px 0 0}.portrait-wrap{align-self:center;max-width:510px}.portrait{width:100%;aspect-ratio:.82;object-fit:cover;object-position:center 27%;border-radius:46% 46% 9% 9% / 28% 28% 9% 9%;display:block;background:#e4ded1}
-.about-section{border-top:1px solid #e9e6df;background:#faf9f5;padding:90px 6%}.about-layout{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(260px,36%) minmax(0,1fr);gap:6%;align-items:start}.about-photo{position:relative;margin-top:54px}.about-photo img{width:100%;height:auto;max-height:650px;object-fit:cover;object-position:center top;border-radius:17px;display:block}.about-label{font-size:12px;letter-spacing:2.7px;color:#a88768;margin:0 0 23px}.about-content h2{font:400 clamp(29px,3vw,43px)/1.25 'Playfair Display',Georgia,serif;letter-spacing:-.5px;margin:0 0 30px}.about-content h2 em{color:var(--green);font-weight:400}.about-content p{font:400 16px/1.85 Georgia,'Times New Roman',serif;color:#363d39;text-align:justify;hyphens:auto;margin:0 0 20px;overflow-wrap:break-word}.about-content p:last-child{margin-bottom:0}
-.section{max-width:1050px;margin:auto;padding:85px 7%;border-top:1px solid #e9e6df}.section h2{font:400 36px 'Playfair Display',Georgia,serif;margin:0 0 18px}.section h3{font:400 25px 'Playfair Display',Georgia,serif;margin-top:35px}.section p{font-size:16px;line-height:1.9;color:#4e5752;max-width:760px}.section a.inline{color:var(--green);text-decoration:underline;text-underline-offset:4px}.translation-card{max-width:550px;margin:30px auto;position:relative}.translation-card img{width:100%;display:block;border-radius:18px}.translation-download{position:absolute;left:5%;bottom:3%;width:90%;height:9%}.contact .eyebrow{margin-bottom:18px}.contact .email-link{color:var(--green);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.footer{padding:32px 7%;text-align:center;font-size:12px;color:#818780;border-top:1px solid #e9e6df}
-@media(max-width:1050px){.header-inner{flex-direction:column;align-items:flex-start}.nav{justify-content:flex-start}.hero{padding-left:7%;gap:5%}.about-layout{gap:4%}.about-content p{font-size:15px}}
-@media(max-width:700px){.header-inner{padding:22px 6%}.identity-name{font-size:28px}.identity-sub{font-size:8px;letter-spacing:1.6px}.nav{gap:13px 19px}.nav a{font-size:10px}.hero{padding:55px 7% 70px;display:flex;flex-direction:column;align-items:stretch;min-height:0}.hero h1{font-size:clamp(43px,10vw,65px)}.decor{font-size:330px;top:130px}.portrait-wrap{width:78%;align-self:center;margin-top:55px}.description{font-size:21px}.about-section{padding:55px 7%}.about-layout{grid-template-columns:1fr;gap:36px}.about-photo{margin:0 auto;width:100%;max-width:430px}.about-photo img{max-height:none}.about-content h2{font-size:clamp(29px,7vw,39px)}.about-content p{text-align:left;font-size:16px;line-height:1.8;hyphens:none}.section{padding:65px 7%}}
-/* Smaller About Me portrait */
-.about-layout {
-  grid-template-columns: 220px minmax(0, 1fr);
-  gap: 6%;
-}
-
-.about-photo {
-  width: 100%;
-  max-width: 220px;
-}
-
-.about-photo img {
-  width: 100%;
-  height: auto;
-  max-height: none;
-}
-
-@media (max-width: 700px) {
-  .about-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .about-photo {
-    width: 100%;
-    max-width: 220px;
-    margin: 0 auto;
-  }
-}
-/* No decorative circles on personal portraits, at any screen size */
-.portrait-wrap .dot-top,
-.portrait-wrap .dot-bottom,
-.about-photo::before,
-.about-photo:before { display: none !important; content: none !important; }
-
-/* Second article: same card width and gold download band as Ferenczi */
-.transference-card {
-  max-width: 550px;
-  width: 100%;
-  margin: 36px auto 80px;
-  padding: 0;
-  text-align: center;
-}
-.transference-card .article-cover {
-  display: block;
-  width: 180px;
-  max-width: 100%;
-  height: 210px;
-  object-fit: fill;
-  border-radius: 12px;
-  margin: 0 auto 22px;
-}
-.transference-card h3,
-.transference-card p {
-  text-align: center;
-  margin-left: auto;
-  margin-right: auto;
-}
-.transference-card .download-button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 90%;
-  max-width: none;
-  min-height: 52px;
-  padding: 12px 14px;
-  margin: 24px auto 0;
-  border-radius: 40px;
-  background: #c9a85d;
-  color: #333;
-  font: 15px Georgia, serif;
-  text-decoration: none;
-  text-align: center;
-}
-.transference-card .download-button:hover,
-.transference-card .download-button:focus-visible {
-  background: #b9964c;
-}
-
-/* Mobile-only refinement: smaller portraits beside their own text */
-@media (max-width: 700px) {
-  .hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 37%);
-    align-items: center;
-    gap: 14px;
-    padding: 42px 6% 48px;
-    min-height: 0;
-  }
-  .hero-copy { min-width: 0; }
-  .hero .eyebrow { font-size: 9px; letter-spacing: 1.2px; margin-bottom: 16px; }
-  .hero h1 { font-size: clamp(24px, 6.1vw, 36px); line-height: 1.16; letter-spacing: -0.6px; margin-bottom: 16px; }
-  .hero .description { font-size: clamp(13px, 3.3vw, 16px); line-height: 1.45; margin-bottom: 18px; }
-  .hero .cta { padding: 12px 13px; gap: 7px; font-size: 9px; letter-spacing: .3px; }
-  .hero .cta span { font-size: 16px; }
-  .hero .consult { font-size: 11px; line-height: 1.4; margin-top: 12px; }
-  .hero .portrait-wrap { width: 100%; max-width: none; margin: 0; align-self: center; }
-  .hero .portrait { width: 100%; height: auto; aspect-ratio: .82; }
-  .hero .decor { display: none; }
-
-  .about-section { padding: 48px 6%; }
-  .about-layout { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: 14px; align-items: start; max-width: 100%; }
-  .about-photo {
-    float: none;
-    width: 100%;
-    max-width: none;
-    margin: 5px 0 0;
-    position: relative;
-  }
-  .about-photo img { width: 100%; height: auto; max-height: none; }
-  .about-content { display: block; min-width: 0; }
-  .about-label { font-size: 10px; letter-spacing: 1.3px; margin-bottom: 12px; }
-  .about-content h2 { font-size: clamp(22px, 5.2vw, 30px); line-height: 1.25; margin-bottom: 16px; }
-  .about-content p { font-size: 14px; line-height: 1.7; text-align: left; hyphens: none; overflow-wrap: break-word; }
-  .transference-card { width: 86%; margin: 30px auto 60px; }
-  .transference-card .download-button { font-size: 12px; min-height: 45px; }
-}
-
-/* Books: responsive gallery, consistent with existing website */
-.books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 24px;margin:38px auto 0;align-items:start}
-.book-entry{min-width:0;text-align:center;margin:0}
-.book-entry img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 5px 18px rgba(0,0,0,.06)}
-.book-entry summary{list-style:none;cursor:pointer}.book-entry summary::-webkit-details-marker{display:none}
-.book-entry h3{font-size:21px;margin:18px 0 8px}
-.book-entry p{margin:8px auto;font-size:14px}
-.book-description{padding:12px 4px 18px;text-align:right}.book-description p{text-align:right;line-height:1.7}
-.book-read-link{display:inline-block;margin-top:10px;padding:12px 20px;border-radius:30px;background:#c9a85d;color:#233e37;font-size:14px}
-@media(max-width:700px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.book-entry h3{font-size:17px}}
-</style>
-</head>
-<body>
-<header class="site-header"><div class="header-inner"><a aria-label="Soudabeh Gharibi home" class="identity" href="#home"><svg aria-hidden="true" class="leaf" fill="none" viewbox="0 0 48 65" xmlns="http://www.w3.org/2000/svg"><path d="M8 54C3 34 13 15 41 4c1 26-8 42-33 50Z" stroke="currentColor" stroke-width="1.4"></path><path d="M3 63C15 39 23 28 41 4M12 43l-5-13M19 33l-1-14M23 31l12 1M15 42l15 1" stroke="currentColor" stroke-width="1.1"></path></svg><div><div class="identity-name">Soudabeh Gharibi</div><div class="identity-sub">PSYCHOTHERAPY · PSYCHOANALYSIS · THOUGHT</div></div></a><nav aria-label="Main navigation" class="nav"><a href="#about">ABOUT</a><a href="writing.html#practice">CLINICAL PRACTICE</a><a href="writing.html#writing">PSYCHOANALYSIS</a><a href="writing.html#writing">WRITING</a><a href="writing.html#podcast">PODCAST</a><a href="#books">BOOKS</a><a href="#contact">CONTACT</a></nav></div></header>
-<main id="home">
-<section class="hero"><div aria-hidden="true" class="decor">∿</div><div class="hero-copy"><div class="eyebrow">—   A SPACE TO EXPLORE   —</div><h1>What remains<br/>unsaid <em>still<br/>speaks.</em></h1><p class="description">Exploring the unconscious, desire, and the patterns that shape our lives.</p><a class="cta" href="#contact">BOOK A FIRST CONVERSATION <span aria-hidden="true">→</span></a><p class="consult">Complimentary 15-minute consultation · No commitment</p></div><div class="portrait-wrap"><img alt="Portrait of Soudabeh Gharibi" class="portrait" src="photo_2026-10-10_14-22-39.jpg.png"/></div></section>
-<section class="about-section" id="about"><div class="about-layout"><div class="about-photo"><img alt="Soudabeh Gharibi portrait" loading="lazy" src="about-me.jpg"/></div><div class="about-content"><div class="about-label">— ABOUT ME —</div><h2>Psychotherapy, Psychoanalysis, and a Commitment to <em>Deep Listening.</em></h2>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Soudabeh Gharibi — psychotherapy, psychoanalysis and writing in Toronto."><title>Soudabeh Gharibi | Psychotherapy &amp; Psychoanalysis</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"><style>
+:root{--cream:#faf8f2;--ink:#1d211f;--green:#456e63;--gold:#bc9877;--muted:#777b76}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}.site-header{border-bottom:1px solid #e9e6df;background:rgba(250,248,242,.96)}.header-inner{max-width:1400px;margin:auto;padding:20px 5.5%;display:flex;align-items:center;justify-content:space-between;gap:32px}.identity{display:flex;align-items:center;gap:18px}.leaf{width:39px;height:52px;color:var(--green);flex:none}.identity-name{font:400 clamp(24px,2.5vw,37px)/1.12 'Playfair Display',Georgia,serif;white-space:nowrap}.identity-sub{margin-top:9px;font-size:9px;letter-spacing:3px;color:#565f5b;white-space:nowrap}.nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:clamp(15px,2.2vw,35px)}.nav a{font-size:11px;letter-spacing:.6px;color:#4c6b64;padding:10px 0}.nav a:hover,.nav a:focus{border-bottom:1px solid var(--green)}.hero{position:relative;max-width:1400px;min-height:680px;margin:auto;padding:75px 6.5% 85px 15%;display:grid;grid-template-columns:1.2fr .9fr;gap:7%;align-items:center;overflow:hidden}.decor{position:absolute;left:-50px;top:80px;font:italic 510px/.9 'Playfair Display',serif;color:#e9e7df;opacity:.48;pointer-events:none}.hero-copy,.portrait-wrap{position:relative;z-index:1}.eyebrow{font-size:13px;letter-spacing:4px;color:var(--gold);margin-bottom:35px}.hero h1{font:400 clamp(43px,5.4vw,78px)/1.19 'Playfair Display',Georgia,serif;letter-spacing:-2px;margin:0 0 32px}.hero h1 em{font-weight:400;color:var(--green)}.description{font:italic clamp(19px,2vw,27px)/1.55 'Playfair Display',Georgia,serif;color:#4d5551;max-width:570px;margin:0 0 44px}.cta{display:inline-flex;align-items:center;gap:25px;padding:20px 32px;border-radius:40px;background:var(--green);color:#fff;letter-spacing:2px;font-size:12px}.cta:hover{background:#34584f}.cta span{font-size:22px;line-height:0}.consult{font:16px 'Playfair Display',serif;color:#91938e;margin:20px 0 0}.portrait-wrap{align-self:center;max-width:510px}.portrait{width:100%;aspect-ratio:.82;object-fit:cover;object-position:center 27%;border-radius:46% 46% 9% 9% / 28% 28% 9% 9%;display:block;background:#e4ded1}.about-section{border-top:1px solid #e9e6df;background:#faf9f5;padding:90px 6%}.about-layout{max-width:1320px;margin:auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:6%;align-items:start}.about-photo{position:relative;margin-top:54px;width:100%;max-width:220px}.about-photo img{width:100%;height:auto;border-radius:17px;display:block}.about-label{font-size:12px;letter-spacing:2.7px;color:#a88768;margin:0 0 23px}.about-content h2{font:400 clamp(29px,3vw,43px)/1.25 'Playfair Display',Georgia,serif;letter-spacing:-.5px;margin:0 0 30px}.about-content h2 em{color:var(--green);font-weight:400}.about-content p{font:400 16px/1.85 Georgia,'Times New Roman',serif;color:#363d39;text-align:justify;hyphens:auto;margin:0 0 20px;overflow-wrap:break-word}.section{max-width:1050px;margin:auto;padding:85px 7%;border-top:1px solid #e9e6df}.section h2{font:400 36px 'Playfair Display',Georgia,serif;margin:0 0 18px}.section p{font-size:16px;line-height:1.9;color:#4e5752;max-width:760px}.contact .eyebrow{margin-bottom:18px}.email-link{color:var(--green);text-decoration:underline;overflow-wrap:anywhere}.footer{padding:32px 7%;text-align:center;font-size:12px;color:#818780;border-top:1px solid #e9e6df}
+.books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 24px;margin:38px auto 0;align-items:start}.book-entry{min-width:0;text-align:center}.book-entry summary{list-style:none;cursor:pointer}.book-entry summary::-webkit-details-marker{display:none}.book-entry img{display:block;width:100%;height:280px;object-fit:contain;object-position:center bottom}.book-entry h3{font:400 20px 'Playfair Display',Georgia,serif;margin:12px 0 8px}.book-entry p{font-size:14px;margin:8px auto}.book-description{padding:8px 4px}.book-read-link{display:inline-block;margin-top:14px;padding:12px 16px;border-radius:30px;background:#c9a85d;color:#233e37;font-size:13px}.book-read-link:hover{background:#b9964c}
+@media(max-width:1050px){.header-inner{flex-direction:column;align-items:flex-start}.nav{justify-content:flex-start}.hero{padding-left:7%;gap:5%}.about-layout{gap:4%}.about-content p{font-size:15px}}@media(max-width:700px){.header-inner{padding:22px 6%}.identity-name{font-size:28px}.identity-sub{font-size:8px;letter-spacing:1.6px}.nav{gap:13px 19px}.nav a{font-size:10px}.hero{grid-template-columns:minmax(0,1fr) minmax(0,37%);gap:14px;padding:42px 6% 48px;min-height:0}.hero .eyebrow{font-size:9px;letter-spacing:1.2px;margin-bottom:16px}.hero h1{font-size:clamp(24px,6.1vw,36px);line-height:1.16;letter-spacing:-.6px;margin-bottom:16px}.hero .description{font-size:clamp(13px,3.3vw,16px);line-height:1.45;margin-bottom:18px}.hero .cta{padding:12px 13px;gap:7px;font-size:9px;letter-spacing:.3px}.hero .cta span{font-size:16px}.hero .consult{font-size:11px;line-height:1.4;margin-top:12px}.decor{display:none}.about-section{padding:48px 6%}.about-layout{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:14px}.about-photo{max-width:none;margin:5px 0 0}.about-label{font-size:10px;letter-spacing:1.3px;margin-bottom:12px}.about-content h2{font-size:clamp(22px,5.2vw,30px);margin-bottom:16px}.about-content p{font-size:14px;line-height:1.7;text-align:left;hyphens:none}.section{padding:65px 7%}.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.book-entry img{height:clamp(140px,45vw,260px)}.book-entry h3{font-size:17px}}
+</style></head><body><header class="site-header"><div class="header-inner"><a class="identity" href="#home" aria-label="Soudabeh Gharibi home"><svg class="leaf" fill="none" viewBox="0 0 48 65" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 54C3 34 13 15 41 4c1 26-8 42-33 50Z" stroke="currentColor" stroke-width="1.4"/><path d="M3 63C15 39 23 28 41 4M12 43l-5-13M19 33l-1-14M23 31l12 1M15 42l15 1" stroke="currentColor" stroke-width="1.1"/></svg><div><div class="identity-name">Soudabeh Gharibi</div><div class="identity-sub">PSYCHOTHERAPY · PSYCHOANALYSIS · THOUGHT</div></div></a><nav class="nav" aria-label="Main navigation"><a href="#about">ABOUT</a><a href="writing.html#practice">CLINICAL PRACTICE</a><a href="writing.html#writing">PSYCHOANALYSIS</a><a href="writing.html#writing">WRITING</a><a href="writing.html#podcast">PODCAST</a><a href="#books">BOOKS</a><a href="#contact">CONTACT</a></nav></div></header><main id="home"><section class="hero"><div class="decor" aria-hidden="true">∿</div><div class="hero-copy"><div class="eyebrow">— &nbsp; A SPACE TO EXPLORE &nbsp; —</div><h1>What remains<br>unsaid <em>still<br>speaks.</em></h1><p class="description">Exploring the unconscious, desire, and the patterns that shape our lives.</p><a class="cta" href="#contact">BOOK A FIRST CONVERSATION <span aria-hidden="true">→</span></a><p class="consult">Complimentary 15-minute consultation · No commitment</p></div><div class="portrait-wrap"><img class="portrait" alt="Portrait of Soudabeh Gharibi" src="photo_2026-10-10_14-22-39.jpg.png"></div></section>
+<section class="about-section" id="about"><div class="about-layout"><div class="about-photo"><img alt="Soudabeh Gharibi portrait" loading="lazy" src="about-me.jpg"></div><div class="about-content"><div class="about-label">— ABOUT ME —</div><h2>Psychotherapy, Psychoanalysis, and a Commitment to <em>Deep Listening.</em></h2>
 <p>I am Soudabeh Gharibi, currently practicing in Toronto. I hold a PhD in Health Psychology and an MA in Clinical Psychology. I am a Registered Psychotherapist (Qualifying) with the College of Registered Psychotherapists of Ontario (CRPO) and a Canadian Certified Counsellor (CCC).</p>
 <p>My clinical training and experience include psychotherapy with adults and adolescents, parenting support, and work with individuals and couples experiencing anxiety, depression, trauma, obsessive-compulsive disorder (OCD), eating disorders, obesity-related psychological concerns, chronic pain, and relationship challenges.</p>
 <p>My clinical approach is grounded in psychoanalytic theory and practice. I have received training in modern psychoanalysis, Lacanian psychoanalysis, and psychodynamic approaches, while also drawing on cognitive behavioural therapy (CBT) and schema therapy. I have also been engaged in my own personal psychoanalysis for many years, an experience that continues to inform and deepen my understanding of the therapeutic process.</p>
 <p>Alongside my private practice, I have worked in psychiatric hospitals, as well as general hospital settings where my clinical work focused on eating disorders, obesity, and the psychological challenges associated with cancer. I have also served as a psychologist in emergency medical services and provided crisis intervention, psychological support, and group therapy across various clinical and community settings.</p>
 <p>My professional activities extend to teaching and translating in the field of mental health, including courses on crisis and disaster psychology and workshops on stress management, anger management, time management, and communication skills.</p>
-<p>I offer psychotherapy in both Farsi and English, and I am committed to creating a space where you can speak freely, feel heard, and explore what matters to you.</p>
-</div></div></section>
-
-
-
-
-
-<section class="section" id="books">
-<div class="eyebrow">— BOOKS —</div>
-<h2>Books &amp; Translations</h2>
-<p>Selected books and translations. Select a cover to see more information.</p>
-<div class="books-grid">
-<div class="book-entry">
-  <img src="lacan-seminar-3-xvii.jpg" alt="Cover of The Psychoses, Book III, Part XVII, by Jacques Lacan" loading="lazy">
-  <h3>The Seminar of Jacques Lacan</h3>
-  <p>Book III — The Psychoses (1955–1956)</p>
-  <p>Part XVII: Metaphor and Metonymy (I)</p>
-  <h3 lang="fa" dir="rtl">سمینار سوم ژاک لکان: سایکوزها</h3>
-  <p lang="fa" dir="rtl">فصل هفدهم: استعاره و مجاز مرسل (۱)</p>
-  <p lang="fa" dir="rtl">ترجمهٔ فارسی: سودابه غریبی</p>
-  <p>Persian Translation by Soudabeh Gharibi</p>
-  <a class="book-read-link" href="lacan-seminar-3-xvii.pdf" download>↓ Download PDF<br><span lang="fa" dir="rtl">دانلود ترجمهٔ فارسی</span></a>
-</div>
-<div class="book-entry"><a href="read-eight-dates.html" aria-label="مطالعه آنلاین کتاب هشت قرار"><img src="hasht-gharar-cover.jpg" alt="جلد کتاب هشت قرار" loading="lazy"></a><h3 lang="fa" dir="rtl">هشت قرار</h3><p style="text-align:center">Eight Dates</p><a class="book-read-link" href="read-eight-dates.html" lang="fa" dir="rtl">مطالعه آنلاین کتاب</a></div>
+<p>I offer psychotherapy in both Farsi and English, and I am committed to creating a space where you can speak freely, feel heard, and explore what matters to you.</p></div></div></section>
+<section class="section" id="books"><div class="eyebrow">— BOOKS —</div><h2>Books &amp; Translations</h2><p>Selected books and translations. Select a cover to see more information.</p><div class="books-grid">
+<div class="book-entry"><details><summary><img src="lacan-seminar-3-xvii.jpg" alt="The Psychoses, Book III, Part XVII, by Jacques Lacan" loading="lazy"></summary><div class="book-description"><h3>The Seminar of Jacques Lacan</h3><p>Book III — The Psychoses (1955–1956)</p><p>Part XVII: Metaphor and Metonymy (I)</p><h3 lang="fa" dir="rtl">سمینار سوم ژاک لکان: سایکوزها</h3><p lang="fa" dir="rtl">فصل هفدهم: استعاره و مجاز مرسل (۱)</p><p lang="fa" dir="rtl">ترجمهٔ فارسی: سودابه غریبی</p><p>Persian Translation by Soudabeh Gharibi</p></div></details><a class="book-read-link" href="lacan-seminar-3-xvii.pdf" download>↓ Download PDF<br><span lang="fa" dir="rtl">دانلود ترجمهٔ فارسی</span></a></div>
+<div class="book-entry"><a href="read-eight-dates.html" aria-label="مطالعه آنلاین کتاب هشت قرار"><img src="hasht-gharar-cover.jpg" alt="جلد کتاب هشت قرار" loading="lazy"></a><a class="book-read-link" href="read-eight-dates.html" lang="fa" dir="rtl">مطالعه آنلاین کتاب</a></div>
 <details class="book-entry"><summary><img src="book-seven-principles.jpg" alt="جلد کتاب هفت اصل برای رسیدن به موفقیت در ازدواج" loading="lazy"></summary><div class="book-description" lang="fa" dir="rtl"><h3>هفت اصل برای رسیدن به موفقیت در ازدواج</h3><p>نویسنده: جان گاتمن و نان سیلور</p><p>توضیحات تکمیلی کتاب به‌زودی اضافه می‌شود.</p></div></details>
 <details class="book-entry"><summary><img src="book-love-brain.jpg" alt="جلد کتاب مدارهای مغزی عشق را تقویت کنید!" loading="lazy"></summary><div class="book-description" lang="fa" dir="rtl"><h3>مدارهای مغزی عشق را تقویت کنید!</h3><p>نویسنده: استن تاتکین</p><p>توضیحات تکمیلی کتاب به‌زودی اضافه می‌شود.</p></div></details>
 <details class="book-entry"><summary><img src="book-self-therapy.jpg" alt="جلد کتاب تجربه طرحواره‌درمانی از درون" loading="lazy"></summary><div class="book-description" lang="fa" dir="rtl"><h3>تجربه طرحواره‌درمانی از درون</h3><p>نویسنده: جان فارل و آیدا شاو</p><p>توضیحات تکمیلی کتاب به‌زودی اضافه می‌شود.</p></div></details>
 <details class="book-entry"><summary><img src="book-mindfulness-couples.jpg" alt="جلد کتاب ذهن‌آگاهی و پذیرش در زوج‌درمانی" loading="lazy"></summary><div class="book-description" lang="fa" dir="rtl"><h3>ذهن‌آگاهی و پذیرش در زوج‌درمانی</h3><p>نویسنده: دایان گهارت</p><p>توضیحات تکمیلی کتاب به‌زودی اضافه می‌شود.</p></div></details>
 <details class="book-entry"><summary><img src="book-prehospital.jpg" alt="جلد کتاب عوامل انسانی و ارگونومی مراقبت‌های پیش‌بیمارستانی" loading="lazy"></summary><div class="book-description" lang="fa" dir="rtl"><h3>عوامل انسانی و ارگونومی مراقبت‌های پیش‌بیمارستانی</h3><p>توضیحات تکمیلی کتاب به‌زودی اضافه می‌شود.</p></div></details>
 <details class="book-entry"><summary><img src="book-chronic-illness.jpg" alt="جلد کتاب سازگاری با بیماری‌های مزمن، تأثیر و مداخله" loading="lazy"></summary><div class="book-description" lang="fa" dir="rtl"><h3>سازگاری با بیماری‌های مزمن، تأثیر و مداخله</h3><p>توضیحات تکمیلی کتاب به‌زودی اضافه می‌شود.</p></div></details>
-</div>
-</section>
-<section class="section contact" id="contact"><div class="eyebrow">06 / Get in Touch</div><h2>Get in Touch</h2><p>For psychotherapy inquiries, professional collaborations, or general questions, please feel free to reach out.</p><p><a class="email-link" href="mailto:Soudabehgharibi86@gmail.com">Soudabehgharibi86@gmail.com</a></p><a class="cta" href="mailto:Soudabehgharibi86@gmail.com">SEND AN EMAIL <span aria-hidden="true">→</span></a></section>
-</main>
-<footer class="footer">© <span id="year">2026</span> Soudabeh Gharibi · Toronto, Ontario, Canada</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+</div></section><section class="section contact" id="contact"><div class="eyebrow">06 / Get in Touch</div><h2>Get in Touch</h2><p>For psychotherapy inquiries, professional collaborations, or general questions, please feel free to reach out.</p><p><a class="email-link" href="mailto:Soudabehgharibi86@gmail.com">Soudabehgharibi86@gmail.com</a></p><a class="cta" href="mailto:Soudabehgharibi86@gmail.com">SEND AN EMAIL <span aria-hidden="true">→</span></a></section></main><footer class="footer">© <span id="year">2026</span> Soudabeh Gharibi · Toronto, Ontario, Canada</footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
